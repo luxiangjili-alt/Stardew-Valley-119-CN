@@ -1,2 +1,12 @@
-# Stardew-Valley-119-CN
-星露谷物语 119 组件中文联机修复版 · Windows Steam 1.6.15 · SMAPI 4.5.2 · 安装包见 Releases
+# 星露谷物语 119 组件中文联机修复版
+
+Windows Steam 版 1.6.15 · SMAPI 4.5.2
+
+[下载完整整合包（ZIP，约 492 MB）](https://github.com/luxiangjili-alt/Stardew-Valley-119-CN/releases/download/v2026.12.13-119/Stardew-119-CN-20261213.zip) · [查看安装说明](https://github.com/luxiangjili-alt/Stardew-Valley-119-CN/releases/tag/v2026.12.13-119)
+
+## 游玩前请留意
+
+当前版本仍在优化中，部分内容尚未汉化，游戏中会看到英文。
+
+- 整合包加载的组件较多，进入游戏、退出游戏或创建角色时，可能会短暂卡顿。遇到这种情况，请稍等片刻。
+- 拿出鱼竿时也可能卡顿。如果卡顿持续，退出后重新进入游戏，通常就能恢复。
